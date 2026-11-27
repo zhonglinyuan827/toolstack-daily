@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Hallucinations: How to Fact-Check AI Output Fast | ToolStack Daily</title>
+<meta name="description" content="AI tools invent facts confidently — dates, prices, quotes, statistics. A fast, practical verification routine for small businesses: what to always check, how to check it in minutes, and prompts that reduce inventions.">
+<link rel="canonical" href="https://zhonglinyuan827.github.io/toolstack-daily/articles/ai-hallucinations-fact-check.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolStack Daily">
+<meta property="og:title" content="AI Hallucinations: How to Fact-Check AI Output Fast">
+<meta property="og:description" content="AI tools invent facts confidently — dates, prices, quotes, statistics. A fast, practical verification routine for small businesses: what to always check, how to check it in minutes, and prompts that reduce inventions.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header"><a class="logo" href="../index.html">ToolStack Daily</a>
+<nav><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>AI Hallucinations: How to Fact-Check AI Output Fast</h1>
+<p class="byline">Updated <time datetime="2026-11-27">2026-11-27</time> &middot; 10 min read</p>
+<p>Ask an AI assistant for a statistic to support your blog post and it will happily provide one — precise, plausible and, more often than you would like, invented. This is the hallucination problem: language models are built to produce text that <em>sounds</em> right, and when the true answer is not at hand, sounding right is what they do anyway. For a small business, the cost of publishing an invented price, date or claim ranges from embarrassment to refunds to legal trouble. The good news: you do not need to verify everything. You need a fast routine for the things that matter, and this guide is that routine.</p>
+<h2>What AI gets wrong most often</h2>
+<p>Hallucinations are not random. They cluster in predictable places, which is what makes a checklist possible:</p>
+<ul>
+<li><strong>Numbers and statistics.</strong> Market sizes, percentages, survey results. The more specific the figure, the more suspicious you should be.</li>
+<li><strong>Prices, dates and deadlines.</strong> Tool pricing, event dates, policy changes — anything that changes over time or that the model may half-remember.</li>
+<li><strong>Quotes and attributions.</strong> &quot;As Steve Jobs said…&quot; — frequently neither said nor Jobs.</li>
+<li><strong>Citations and links.</strong> Models invent plausible-looking references and URLs. A citation you have not clicked is not a citation.</li>
+<li><strong>Details about your own business.</strong> Your prices, your opening hours, your policies — supplied from vibes unless you gave them in the prompt. (This is why the fact-list technique in our <a href="copy-paste-prompts-small-business-marketing.html">prompt library</a> matters.)</li>
+<li><strong>Confident summaries of documents it could not fully read.</strong> Long inputs get summarised from partial attention; key caveats vanish first. Our <a href="claude-long-documents-workflow.html">long-document workflow</a> builds checks around exactly this.</li>
+</ul>
+<h2>The two-minute rule: sort claims by stakes</h2>
+<p>Verification effort should follow consequence. Before publishing anything AI-assisted, scan it once and sort every factual claim into three buckets:</p>
+<p><strong>Bucket 1 — verify always.</strong> Prices, dates, numbers, legal or safety claims, anything about a real named person or company, and anything a customer could act on. No exceptions, no matter how confident the text sounds. Confidence is a style, not evidence.</p>
+<p><strong>Bucket 2 — verify if easy.</strong> Background facts that support your argument but are not the argument: founding years, general feature descriptions, historical colour. One quick search each, or soften the wording (&quot;tools like X typically…&quot;) until the claim matches what you can stand behind.</p>
+<p><strong>Bucket 3 — let it go.</strong> Opinions, framing, examples clearly presented as illustrative, and your own voice. Verification cannot improve a metaphor.</p>
+<p>Most pieces contain only three to six Bucket 1 claims. That is the whole job: checking them takes minutes, and skipping them is where businesses get hurt.</p>
+<h2>How to verify, claim by claim</h2>
+<ul>
+<li><strong>Prices and features:</strong> the vendor&#x27;s official pricing or product page, today. Not a review site, not last month&#x27;s memory. This is why articles on this site keep sending you to official pages — plans genuinely change that often.</li>
+<li><strong>Statistics:</strong> find the original source, not another article citing it. If the trail ends at &quot;studies show&quot; with no study, delete the number or replace it with your own experience.</li>
+<li><strong>Quotes:</strong> search the exact phrase in quotation marks. If it only appears on quote-aggregator sites, treat it as folklore.</li>
+<li><strong>Citations and links:</strong> click every one. A link that resolves to a real page that does not say what the text claims is worse than no link — check the claim against the page, not just the page&#x27;s existence.</li>
+<li><strong>Research-heavy questions:</strong> use a source-first tool for the checking pass. Our comparison of <a href="perplexity-vs-chatgpt-research.html">Perplexity vs ChatGPT for research</a> covers which tool fits which kind of verification.</li>
+</ul>
+<h2>Prompts that reduce inventions upstream</h2>
+<p>You cannot prompt hallucinations to zero, but you can cut them sharply:</p>
+<ul>
+<li><strong>&quot;Use only the facts I provide. If something is not in them, write [CHECK] instead of guessing.&quot;</strong> Then search your draft for [CHECK] before publishing.</li>
+<li><strong>&quot;Separate what you know from what you are inferring. Label inferences.&quot;</strong> Models are surprisingly willing to mark their own uncertainty when asked directly — and surprisingly unwilling to volunteer it otherwise.</li>
+<li><strong>&quot;Give the source for each statistic, or omit the statistic.&quot;</strong> Half the numbers will disappear. Those were the invented ones.</li>
+<li><strong>&quot;Argue against this draft: which claims would a sceptical reader challenge first?&quot;</strong> A self-critique pass surfaces the weakest claims while there is still time to fix them — the same trick as the critique prompt in our <a href="prompt-engineering-guide-creators.html">prompting guide</a>.</li>
+</ul>
+<h2>Build the habit into your workflow</h2>
+<p>Verification fails when it is a separate, skippable phase. Attach it to moments that already exist: the read-aloud pass before scheduling a post, the preview check before sending a newsletter, the second pair of eyes on anything with a price in it. Solo operators can make the AI do the first sweep — paste the final draft into a fresh conversation and ask it to list every Bucket 1 claim with its source or a [CHECK] flag — then verify the flagged list by hand. Teams should make one person the named checker for customer-facing claims; &quot;everyone checks&quot; means nobody does.</p>
+<p>And keep perspective: the goal is not a risk-free business, it is a business whose published facts are true. AI drafting plus a two-minute verification routine is still dramatically faster than writing everything from scratch — it is simply the version of the workflow that does not end with a correction post.</p>
+<h2>A worked example</h2>
+<p>Say the AI drafts a social post claiming your industry &quot;grew 34 percent last year&quot; and that a popular tool &quot;now costs half what it did in 2024&quot;. Two Bucket 1 claims, two different checks. The growth figure: search for the original report — you find the number belongs to a different segment, a different year, or to no report at all; the claim dies or gets rewritten as your own observation (&quot;we have never been busier&quot;). The price claim: open the vendor&#x27;s pricing page — the current price is there in black and white, and it is neither half nor double; you publish the real figure or drop the comparison. Total elapsed time: about four minutes. Total cost of skipping it: a public correction, or worse, a customer who acted on the wrong price and remembers who told them.</p>
+<p>Notice that neither check required expertise — just the refusal to let confident formatting substitute for a source. That refusal, repeated, is the entire skill.</p>
+<section class="faq"><h2>Frequently Asked Questions</h2>
+<h3>How can I tell if something the AI wrote is hallucinated?</h3>
+<p>You often cannot tell from the text itself — invented facts arrive in the same confident tone as real ones. That is exactly why the routine is claim-based rather than vibe-based: identify the checkable claims, and check those against primary sources regardless of how the draft feels.</p>
+<h3>Are newer AI models hallucination-free?</h3>
+<p>No. Each generation invents less, and grounds better when given sources, but the failure mode has not disappeared — it has become rarer and therefore easier to miss. The verification routine stays worth its two minutes.</p>
+<h3>What is the single highest-value check?</h3>
+<p>Any price, date or statistic a customer might act on. If you only ever verify one category, verify the numbers your audience will use to make a decision.</p>
+<h3>Should I disclose that content was AI-assisted?</h3>
+<p>Rules vary by platform, industry and country, and they keep changing — check the current policy wherever you publish. Regardless of disclosure rules, the facts are your responsibility: &quot;the AI wrote it&quot; has never once worked as a defence with a customer.</p>
+</section>
+<aside class="related"><h2>Keep Reading</h2><ul><li><a href="prompt-engineering-guide-creators.html">Prompt Engineering for Creators: A No-Jargon Guide to Better AI Output</a></li><li><a href="perplexity-vs-chatgpt-research.html">Perplexity vs ChatGPT for Research: Sources or Synthesis?</a></li><li><a href="claude-long-documents-workflow.html">Claude for Long Documents: A Practical Workflow Guide</a></li></ul></aside>
+</article>
+</main>
+<footer><p>&copy; 2026 ToolStack Daily. Practical guides, written and reviewed by humans, updated as tools change.</p></footer>
+</body>
+</html>
