@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Coding Agents Compared: Antigravity, Copilot and Friends | ToolStack Daily</title>
+<meta name="description" content="Google Antigravity, GitHub Copilot&#x27;s agent features and the new wave of coding agents explained for non-developers and small teams — what they do, how they differ, and who should use which.">
+<link rel="canonical" href="https://zhonglinyuan827.github.io/toolstack-daily/articles/ai-coding-agents-compared.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ToolStack Daily">
+<meta property="og:title" content="AI Coding Agents Compared: Antigravity, Copilot and Friends">
+<meta property="og:description" content="Google Antigravity, GitHub Copilot&#x27;s agent features and the new wave of coding agents explained for non-developers and small teams — what they do, how they differ, and who should use which.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header"><a class="logo" href="../index.html">ToolStack Daily</a>
+<nav><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav></header>
+<main>
+<article>
+<h1>AI Coding Agents Compared: Antigravity, Copilot and Friends</h1>
+<p class="byline">Updated <time datetime="2026-11-27">2026-11-27</time> &middot; 10 min read</p>
+<p>November 2026 was the month coding agents stopped being a developer curiosity. Google launched Antigravity, an agent-first development platform built around the Gemini 4 family. GitHub&#x27;s Copilot Fusion — which routes each step of a coding task to a suitable model automatically — had just become generally available in late October. JetBrains entered with Air, its own agent-oriented environment. If you run a small business and have ever paid a developer to &quot;just change a few things on the website&quot;, this wave matters to you, even if you never write code.</p>
+<p>This comparison explains what these tools are, how they differ in philosophy, and which fits which kind of user. It assumes no programming background; where a term is unavoidable, it is explained in plain English. For the general concept, start with our explainer on <a href="ai-agents-explained.html">AI agents</a>; this article is about the coding branch of the family.</p>
+<h2>From autocomplete to agent</h2>
+<p>Coding AI has passed through three stages, and the differences matter more than any brand name:</p>
+<p>1. <strong>Autocomplete</strong> suggests the next line while a human writes the code. Fast, safe, and entirely human-led.</p>
+<p>2. <strong>Chat assistance</strong> answers questions and writes functions on request, which the human pastes in and tests.</p>
+<p>3. <strong>Agents</strong> take a goal — &quot;add a booking form that emails confirmations&quot; — and work across files: planning steps, editing code, running tests, reading the errors and fixing them, then reporting back for review.</p>
+<p>Antigravity, Copilot&#x27;s agent modes and their rivals all live at stage three, but they differ in how much independence they assume and where they sit in your workflow.</p>
+<h2>Google Antigravity: the agent-first platform</h2>
+<p>Antigravity is Google&#x27;s bet that the centre of gravity moves from the code editor to a mission-control view: you manage agents working in parallel across a project, reviewing their plans and results rather than typing alongside them. It is built around Google&#x27;s Gemini models and designed for tasks scoped in features, not lines.</p>
+<p><strong>Best for:</strong> greenfield projects and substantial builds — a new tool, a new site section, a prototype — especially for teams already in Google&#x27;s ecosystem. Its agent-manager perspective suits people who think in outcomes and are comfortable reviewing work at checkpoints.</p>
+<p><strong>Watch out for:</strong> the review burden moves, it does not vanish. An agent that writes a feature in twenty minutes produces twenty minutes of code someone must sanity-check, and for business-critical systems that someone should still be a developer.</p>
+<h2>GitHub Copilot: the agent inside the world&#x27;s toolbox</h2>
+<p>Copilot&#x27;s advantage is incumbency in the best sense: GitHub is where most of the world&#x27;s code already lives, and Copilot&#x27;s agent features — including Copilot Fusion&#x27;s automatic routing of each task step to an appropriate model — work inside the tools developers already use. Rather than a new platform, it is an upgrade to the existing one: assign an issue, let the agent draft a solution, review the pull request.</p>
+<p><strong>Best for:</strong> teams with existing code on GitHub, and businesses whose developer (in-house or freelance) already works there. The agent arrives where the work, the history and the review process already are — which is why Copilot is often the lowest-friction adoption for real codebases.</p>
+<p><strong>Watch out for:</strong> choice overload. Copilot now spans autocomplete, chat, agent modes and model choices; small teams should standardise on one mode for one job rather than letting everyone improvise.</p>
+<h2>The rest of the field</h2>
+<p>The category is wider than two names. Editor-based agents (Cursor and similar) put agent capabilities inside a code editor and are popular with individual developers who want control at file level. JetBrains Air brings the agent model to the large community that already uses JetBrains IDEs. Terminal-based agents appeal to developers who live on the command line. And the protocol quietly connecting many of these tools to external data and services is <a href="what-is-mcp.html">MCP</a> — increasingly the standard plug between agents and the rest of your software.</p>
+<p>For a small business, the honest summary is that these tools compete on workflow fit more than raw ability: the underlying models are converging, so where the agent sits — your editor, your repo platform, a mission-control dashboard — decides your experience.</p>
+<h2>What this means if you do not code</h2>
+<p>Three practical consequences:</p>
+<p><strong>Prototypes got radically cheaper.</strong> A landing page, an internal tool, a data-cleaning script, a draft of the app idea — an agent can produce a working first version in a session. What used to need a budget meeting now needs a free afternoon, and that changes which ideas get tested.</p>
+<p><strong>Maintenance is the real prize.</strong> Most small-business code spending is not new builds; it is small fixes, updates and &quot;while you&#x27;re here&quot; changes. Agents are excellent at exactly this scutwork — updating dependencies, fixing the form, adding the export button — under a developer&#x27;s or a careful owner&#x27;s review.</p>
+<p><strong>Review is the new bottleneck.</strong> Agents write code faster than humans can verify it. For anything customer-facing or money-touching, keep a human checkpoint: test the flow yourself, and for structural changes, pay your developer to review rather than to write. Their job is shifting from author to editor-in-chief — budget accordingly.</p>
+<h2>How to choose</h2>
+<ul>
+<li><strong>You have a developer or freelancer:</strong> ask which platform they already live in, and put the agent there. Copilot inside GitHub is the common answer.</li>
+<li><strong>You are starting something new and technical help is scarce:</strong> an agent-first platform like Antigravity, used with strict review habits, gets you furthest per hour.</li>
+<li><strong>You only need occasional fixes and scripts:</strong> you may not need a coding agent at all — a general assistant plus the no-code automations in our <a href="automate-work-ai-agents.html">automation guide</a> covers most small-business needs at lower risk.</li>
+<li><strong>Security-sensitive codebase:</strong> whichever you choose, check its current data and training terms for code, and keep secrets and credentials out of prompts and repositories the agent can read.</li>
+</ul>
+<p>Pricing across all of these changes frequently and is bundled in complicated ways; check each vendor&#x27;s current plans rather than trusting any comparison table, including ours.</p>
+<section class="faq"><h2>Frequently Asked Questions</h2>
+<h3>Can AI coding agents replace developers?</h3>
+<p>They replace some developer <em>tasks</em> — boilerplate, small fixes, first drafts — and they make good developers dramatically faster. They do not replace judgement about architecture, security and what should be built. For business-critical systems, treat agents as very fast juniors who always need review.</p>
+<h3>I cannot code at all. Can I use Antigravity or Copilot?</h3>
+<p>You can produce working prototypes and simple tools, and many non-developers do. The limit is verification: if you cannot tell whether the output is correct or safe, keep the agent&#x27;s work to low-stakes projects, or pair with a developer who reviews. Never deploy agent-written code that handles payments or personal data without expert review.</p>
+<h3>What is Copilot Fusion?</h3>
+<p>GitHub&#x27;s approach of automatically routing each step of a task to a suitable model — some steps need the strongest reasoning model, others a fast cheap one — rather than using one model for everything. It became generally available in late October 2026.</p>
+<h3>How do coding agents connect to my other tools?</h3>
+<p>Increasingly through MCP, an open standard that lets agents plug into databases, services and internal systems in a consistent way. Our explainer on <a href="what-is-mcp.html">what MCP is and why it matters</a> covers it without the jargon.</p>
+</section>
+<aside class="related"><h2>Keep Reading</h2><ul><li><a href="ai-agents-explained.html">AI Agents Explained: What They Are and How Small Teams Actually Use Them</a></li><li><a href="automate-work-ai-agents.html">How to Automate Repetitive Work With AI Agents and No-Code Tools</a></li><li><a href="what-is-mcp.html">What Is MCP and Why Every AI Tool Is Adding It?</a></li></ul></aside>
+</article>
+</main>
+<footer><p>&copy; 2026 ToolStack Daily. Practical guides, written and reviewed by humans, updated as tools change.</p></footer>
+</body>
+</html>
